@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Commerce OS | Fully Autonomous Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%); }
+    .glass { background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); }
+  </style>
+</head>
+<body class="gradient-bg text-white min-h-screen">
+  <nav class="container mx-auto px-6 py-6 flex justify-between items-center">
+    <div class="text-2xl font-bold flex items-center gap-2">
+      <i class="fas fa-robot text-cyan-400"></i> AI Commerce OS
+    </div>
+    <div class="space-x-6">
+      <a href="#features" class="hover:text-cyan-400">Features</a>
+      <a href="#pricing" class="hover:text-cyan-400">Pricing</a>
+      <a href="store.html" class="bg-cyan-500 hover:bg-cyan-600 px-5 py-2 rounded-full font-medium">Live Store</a>
+    </div>
+  </nav>
+
+  <section class="container mx-auto px-6 py-20 text-center">
+    <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+      Your Store Runs Itself<br><span class="text-cyan-400">24/7 by AI Agents</span>
+    </h1>
+    <p class="text-xl text-slate-300 max-w-2xl mx-auto mb-10">
+      Zero human operators. CEO Agent, Sales Agent, Support Agent, Finance Agent — all working while you sleep. You are only the legal owner.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="store.html" class="bg-cyan-500 hover:bg-cyan-600 text-black font-bold px-8 py-4 rounded-full text-lg">
+        Explore Live Demo Store
+      </a>
+      <a href="#pricing" class="glass px-8 py-4 rounded-full text-lg hover:bg-white/10">
+        Start Free Trial
+      </a>
+    </div>
+  </section>
+
+  <section id="features" class="container mx-auto px-6 py-16">
+    <h2 class="text-4xl font-bold text-center mb-12">Fully Autonomous Layers</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass p-6 rounded-2xl">
+        <i class="fas fa-crown text-3xl text-yellow-400 mb-4"></i>
+        <h3 class="text-xl font-bold mb-2">Executive Layer</h3>
+        <p class="text-slate-300">CEO, Ops, Strategy, Risk & Ethics Agents coordinate everything.</p>
+      </div>
+      <div class="glass p-6 rounded-2xl">
+        <i class="fas fa-chart-line text-3xl text-green-400 mb-4"></i>
+        <h3 class="text-xl font-bold mb-2">Revenue Layer</h3>
+        <p class="text-slate-300">Sales, Marketing, Ads, Content & SEO Agents drive growth 24/7.</p>
+      </div>
+      <div class="glass p-6 rounded-2xl">
+        <i class="fas fa-headset text-3xl text-blue-400 mb-4"></i>
+        <h3 class="text-xl font-bold mb-2">Customer Layer</h3>
+        <p class="text-slate-300">Support, Success, Refunds & Loyalty Agents keep customers happy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="container mx-auto px-6 py-16">
+    <h2 class="text-4xl font-bold text-center mb-12">Simple Paywall — Start Small</h2>
+    <div class="max-w-md mx-auto glass p-8 rounded-3xl text-center">
+      <h3 class="text-2xl font-bold mb-2">Starter Store</h3>
+      <p class="text-5xl font-extrabold my-4">$49<span class="text-lg">/mo</span></p>
+      <ul class="text-left space-y-3 mb-8 text-slate-300">
+        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Full AI Agent Suite</li>
+        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Unlimited Products</li>
+        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Stripe Checkout</li>
+        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Auto Inventory & Pricing</li>
+      </ul>
+      <button onclick="alert('Connect your Stripe key in config.js to enable checkout')" class="w-full bg-cyan-500 hover:bg-cyan-600 text-black font-bold py-4 rounded-full">
+        Activate Store
+      </button>
+    </div>
+  </section>
+
+  <footer class="text-center py-10 text-slate-400">
+    Built for full autonomy. Human = Legal Owner only.
+  </footer>
+</body>
+</html>

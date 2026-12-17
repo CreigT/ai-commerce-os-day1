@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Storefront | Autonomous Commerce</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="config.js"></script>
+  <style>
+    .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+  </style>
+</head>
+<body class="gradient-bg text-white min-h-screen">
+  <nav class="container mx-auto px-6 py-6 flex justify-between items-center">
+    <a href="index.html" class="text-2xl font-bold">← AI Commerce OS</a>
+    <div id="cart-count" class="bg-cyan-500 text-black px-3 py-1 rounded-full">0</div>
+  </nav>
+
+  <div class="container mx-auto px-6 py-10">
+    <h1 class="text-4xl font-bold mb-2">Live Autonomous Store</h1>
+    <p class="text-slate-300 mb-10">Products researched, priced, and managed by AI Agents.</p>
+
+    <div id="products" class="grid md:grid-cols-3 gap-6"></div>
+  </div>
+
+  <script>
+    async function loadProducts() {
+      const res = await fetch('products.json');
+      const products = await res.json();
+      const container = document.getElementById('products');
+      products.forEach(p => {
+        const card = document.createElement('div');
+        card.className = 'bg-slate-800/50 rounded-2xl p-6 border border-slate-700';
+        card.innerHTML = `
+          <div class="h-40 bg-slate-700 rounded-xl mb-4 flex items-center justify-center text-4xl">📦</div>
+          <h3 class="text-xl font-bold mb-1">${p.name}</h3>
+          <p class="text-slate-400 text-sm mb-4">${p.description}</p>
+          <div class="flex justify-between items-center">
+            <span class="text-2xl font-bold text-cyan-400">$${p.price}</span>
+            <button onclick="addToCart('${p.id}')" class="bg-cyan-500 text-black px-4 py-2 rounded-full font-medium">Add</button>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+    function addToCart(id) {
+      let count = parseInt(document.getElementById('cart-count').textContent);
+      document.getElementById('cart-count').textContent = count + 1;
+      alert('Added to cart! In production this connects to Stripe Checkout via your API key.');
+    }
+    loadProducts();
+  </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "prod-001",
+    "name": "AI-Optimized Smart Watch",
+    "description": "Discovered by Product Research Agent. Dynamically priced by Pricing Agent.",
+    "price": 149,
+    "stock": 42
+  },
+  {
+    "id": "prod-002",
+    "name": "Autonomous Home Hub",
+    "description": "Managed inventory and supplier negotiation handled fully by AI.",
+    "price": 89,
+    "stock": 18
+  },
+  {
+    "id": "prod-003",
+    "name": "Premium Digital Course",
+    "description": "Created and marketed by Content & Marketing Agents.",
+    "price": 29,
+    "stock": 999
+  }
+]
